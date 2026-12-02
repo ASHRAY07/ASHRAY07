@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Ashray Moon!
 
-<!--
-**ASHRAY07/ASHRAY07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 AI Engineer | Python Developer | Full Stack Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm an AI Engineering graduate passionate about building intelligent applications, exploring Generative AI, and developing practical software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 About Me
+
+- 🎓 Background in Artificial Intelligence Engineering
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🧠 Exploring Generative AI, RAG, and Agentic AI
+- 🌱 Currently improving my Data Science and Full Stack Development skills
+- 💡 Love building real-world projects and solving problems
+
+### 🛠️ Tech Stack
+
+**Languages:** Python, C++, JavaScript, SQL
+
+**AI/ML:** TensorFlow, Keras, Scikit-learn, Pandas, OpenCV
+
+**Web Development:** HTML, CSS, JavaScript, Node.js, Flask
+
+**Database:** MongoDB, ChromaDB
+
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab
+
+### 🚀 Featured Projects
+
+- 💊 **Quick Med** – Online Medicine Ordering Application
+- 🤖 **Wealth Management AI Chatbot** – Agentic AI chatbot using LangChain, RAG and ChromaDB
+- 🚗 **Mini Car Surveillance** – Raspberry Pi-based surveillance system
+- 📊 **Road Accident Analysis** – Road accident fatality analysis and prediction using Machine Learning
+- 👁️ **Image Recognition** – Face detection using OpenCV
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/ASHRAY07
+- LinkedIn: https://www.linkedin.com/in/ashray-moon-270763264/
+- Email: ashraymoon98@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
