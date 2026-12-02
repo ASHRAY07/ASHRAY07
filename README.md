@@ -2,7 +2,7 @@
 
 ### 🚀 AI Engineer | Python Developer | Full Stack Developer
 
-Welcome to my GitHub profile! I'm an AI Engineering graduate passionate about building intelligent applications, exploring Generative AI, and developing practical software solutions.
+Welcome to my GitHub profile! I'm an AI Engineering graduate passionate about building intelligent applications, exploring Generative AI, and developing practical software solutions .
 
 ### 💻 About Me
 
@@ -11,6 +11,7 @@ Welcome to my GitHub profile! I'm an AI Engineering graduate passionate about bu
 - 🧠 Exploring Generative AI, RAG, and Agentic AI
 - 🌱 Currently improving my Data Science and Full Stack Development skills
 - 💡 Love building real-world projects and solving problems
+- 🌱 Learning Data Analysis skill
 
 ### 🛠️ Tech Stack
 
