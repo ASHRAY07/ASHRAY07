@@ -38,7 +38,7 @@ Welcome to my GitHub profile! I'm an AI Engineering graduate passionate about bu
 - GitHub: https://github.com/ASHRAY07
 - LinkedIn: https://www.linkedin.com/in/ashray-moon-270763264/
 - Email: ashraymoon98@gmail.com
-- Portolio : ashray07-portfolio.netlify.app
+- Portolio : https://ashray07-portfolio.netlify.app/
 
 ---
 
